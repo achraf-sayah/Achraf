@@ -63,7 +63,7 @@ class _ConverterPageState extends State<ConverterPage> {
                     border: OutlineInputBorder(),
                   ),
                 ),
-                SizedBox(height: 15),
+                SizedBox(height: 14),
                 TextField(
                   controller: rateController,
                   keyboardType: TextInputType.number,
